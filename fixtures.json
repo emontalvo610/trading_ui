@@ -1,0 +1,434 @@
+[
+  {
+    "fixture_id": "1600000000",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Lakers",
+    "away_team": "Celtics",
+    "start_time": "2026-04-05T15:15:00.387188+00:00",
+    "event_title": "Celtics at Lakers"
+  },
+  {
+    "fixture_id": "1600001924",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Warriors",
+    "away_team": "Nuggets",
+    "start_time": "2026-04-05T17:26:56.106737+00:00",
+    "event_title": "Nuggets at Warriors"
+  },
+  {
+    "fixture_id": "1600006530",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Bucks",
+    "away_team": "76ers",
+    "start_time": "2026-04-05T22:21:52.963710+00:00",
+    "event_title": "76ers at Bucks"
+  },
+  {
+    "fixture_id": "1600008916",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Suns",
+    "away_team": "Mavericks",
+    "start_time": "2026-04-05T15:52:09.797975+00:00",
+    "event_title": "Mavericks at Suns"
+  },
+  {
+    "fixture_id": "1600017951",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Heat",
+    "away_team": "Knicks",
+    "start_time": "2026-04-05T15:19:04.176461+00:00",
+    "event_title": "Knicks at Heat"
+  },
+  {
+    "fixture_id": "1600024963",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Clippers",
+    "away_team": "Kings",
+    "start_time": "2026-04-05T17:11:10.967093+00:00",
+    "event_title": "Kings at Clippers"
+  },
+  {
+    "fixture_id": "1600026598",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Timberwolves",
+    "away_team": "Thunder",
+    "start_time": "2026-04-05T21:01:12.674246+00:00",
+    "event_title": "Thunder at Timberwolves"
+  },
+  {
+    "fixture_id": "1600034977",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Cavaliers",
+    "away_team": "Magic",
+    "start_time": "2026-04-05T16:59:18.155425+00:00",
+    "event_title": "Magic at Cavaliers"
+  },
+  {
+    "fixture_id": "1600044272",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Pacers",
+    "away_team": "Nets",
+    "start_time": "2026-04-05T19:11:42.713555+00:00",
+    "event_title": "Nets at Pacers"
+  },
+  {
+    "fixture_id": "1600053300",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Hawks",
+    "away_team": "Bulls",
+    "start_time": "2026-04-05T20:53:33.564620+00:00",
+    "event_title": "Bulls at Hawks"
+  },
+  {
+    "fixture_id": "1600060759",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Grizzlies",
+    "away_team": "Pelicans",
+    "start_time": "2026-04-05T22:35:17.065217+00:00",
+    "event_title": "Pelicans at Grizzlies"
+  },
+  {
+    "fixture_id": "1600060965",
+    "sport": "Basketball",
+    "league": "NBA",
+    "home_team": "Rockets",
+    "away_team": "Spurs",
+    "start_time": "2026-04-05T21:58:53.018220+00:00",
+    "event_title": "Spurs at Rockets"
+  },
+  {
+    "fixture_id": "1600063680",
+    "sport": "Basketball",
+    "league": "NCAAMB",
+    "home_team": "Duke",
+    "away_team": "North Carolina",
+    "start_time": "2026-04-05T17:46:43.368300+00:00",
+    "event_title": "North Carolina at Duke"
+  },
+  {
+    "fixture_id": "1600069354",
+    "sport": "Basketball",
+    "league": "NCAAMB",
+    "home_team": "Kansas",
+    "away_team": "Kentucky",
+    "start_time": "2026-04-06T00:34:19.670599+00:00",
+    "event_title": "Kentucky at Kansas"
+  },
+  {
+    "fixture_id": "1600072981",
+    "sport": "Basketball",
+    "league": "NCAAMB",
+    "home_team": "Gonzaga",
+    "away_team": "UCLA",
+    "start_time": "2026-04-05T16:01:19.569955+00:00",
+    "event_title": "UCLA at Gonzaga"
+  },
+  {
+    "fixture_id": "1600078595",
+    "sport": "Basketball",
+    "league": "NCAAMB",
+    "home_team": "UConn",
+    "away_team": "Purdue",
+    "start_time": "2026-04-05T15:58:01.789566+00:00",
+    "event_title": "Purdue at UConn"
+  },
+  {
+    "fixture_id": "1600084919",
+    "sport": "Basketball",
+    "league": "NCAAMB",
+    "home_team": "Houston",
+    "away_team": "Arizona",
+    "start_time": "2026-04-05T21:02:14.137129+00:00",
+    "event_title": "Arizona at Houston"
+  },
+  {
+    "fixture_id": "1600090654",
+    "sport": "Basketball",
+    "league": "NCAAMB",
+    "home_team": "Tennessee",
+    "away_team": "Auburn",
+    "start_time": "2026-04-05T22:17:50.344321+00:00",
+    "event_title": "Auburn at Tennessee"
+  },
+  {
+    "fixture_id": "1600091465",
+    "sport": "Soccer",
+    "league": "EPL",
+    "home_team": "Arsenal",
+    "away_team": "Chelsea",
+    "start_time": "2026-04-05T16:14:53.741863+00:00",
+    "event_title": "Chelsea at Arsenal"
+  },
+  {
+    "fixture_id": "1600100350",
+    "sport": "Soccer",
+    "league": "EPL",
+    "home_team": "Liverpool",
+    "away_team": "Man City",
+    "start_time": "2026-04-05T15:47:16.807131+00:00",
+    "event_title": "Man City at Liverpool"
+  },
+  {
+    "fixture_id": "1600106651",
+    "sport": "Soccer",
+    "league": "EPL",
+    "home_team": "Tottenham",
+    "away_team": "Man Utd",
+    "start_time": "2026-04-05T23:17:38.567913+00:00",
+    "event_title": "Man Utd at Tottenham"
+  },
+  {
+    "fixture_id": "1600111554",
+    "sport": "Soccer",
+    "league": "EPL",
+    "home_team": "Newcastle",
+    "away_team": "Aston Villa",
+    "start_time": "2026-04-05T20:46:24.677229+00:00",
+    "event_title": "Aston Villa at Newcastle"
+  },
+  {
+    "fixture_id": "1600117579",
+    "sport": "Soccer",
+    "league": "EPL",
+    "home_team": "Brighton",
+    "away_team": "West Ham",
+    "start_time": "2026-04-05T15:27:29.677812+00:00",
+    "event_title": "West Ham at Brighton"
+  },
+  {
+    "fixture_id": "1600118818",
+    "sport": "Soccer",
+    "league": "EPL",
+    "home_team": "Everton",
+    "away_team": "Fulham",
+    "start_time": "2026-04-05T22:43:50.460268+00:00",
+    "event_title": "Fulham at Everton"
+  },
+  {
+    "fixture_id": "1600122651",
+    "sport": "Soccer",
+    "league": "La Liga",
+    "home_team": "Barcelona",
+    "away_team": "Real Madrid",
+    "start_time": "2026-04-05T23:33:11.437957+00:00",
+    "event_title": "Real Madrid at Barcelona"
+  },
+  {
+    "fixture_id": "1600124058",
+    "sport": "Soccer",
+    "league": "La Liga",
+    "home_team": "Atletico Madrid",
+    "away_team": "Sevilla",
+    "start_time": "2026-04-05T18:48:04.544101+00:00",
+    "event_title": "Sevilla at Atletico Madrid"
+  },
+  {
+    "fixture_id": "1600125812",
+    "sport": "Soccer",
+    "league": "La Liga",
+    "home_team": "Real Sociedad",
+    "away_team": "Villarreal",
+    "start_time": "2026-04-05T21:21:24.639994+00:00",
+    "event_title": "Villarreal at Real Sociedad"
+  },
+  {
+    "fixture_id": "1600133340",
+    "sport": "Soccer",
+    "league": "La Liga",
+    "home_team": "Athletic Bilbao",
+    "away_team": "Girona",
+    "start_time": "2026-04-05T16:37:35.547498+00:00",
+    "event_title": "Girona at Athletic Bilbao"
+  },
+  {
+    "fixture_id": "1600139417",
+    "sport": "Soccer",
+    "league": "Bundesliga",
+    "home_team": "Bayern Munich",
+    "away_team": "Dortmund",
+    "start_time": "2026-04-05T17:05:42.253108+00:00",
+    "event_title": "Dortmund at Bayern Munich"
+  },
+  {
+    "fixture_id": "1600145337",
+    "sport": "Soccer",
+    "league": "Bundesliga",
+    "home_team": "Leverkusen",
+    "away_team": "Leipzig",
+    "start_time": "2026-04-05T22:01:05.531285+00:00",
+    "event_title": "Leipzig at Leverkusen"
+  },
+  {
+    "fixture_id": "1600149811",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Yankees",
+    "away_team": "Red Sox",
+    "start_time": "2026-04-05T21:05:28.716204+00:00",
+    "event_title": "Red Sox at Yankees"
+  },
+  {
+    "fixture_id": "1600151080",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Dodgers",
+    "away_team": "Giants",
+    "start_time": "2026-04-05T20:20:29.035573+00:00",
+    "event_title": "Giants at Dodgers"
+  },
+  {
+    "fixture_id": "1600153983",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Astros",
+    "away_team": "Rangers",
+    "start_time": "2026-04-05T16:38:02.489775+00:00",
+    "event_title": "Rangers at Astros"
+  },
+  {
+    "fixture_id": "1600158093",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Braves",
+    "away_team": "Mets",
+    "start_time": "2026-04-05T17:41:58.121764+00:00",
+    "event_title": "Mets at Braves"
+  },
+  {
+    "fixture_id": "1600164409",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Padres",
+    "away_team": "Diamondbacks",
+    "start_time": "2026-04-05T17:11:46.146263+00:00",
+    "event_title": "Diamondbacks at Padres"
+  },
+  {
+    "fixture_id": "1600173634",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Cubs",
+    "away_team": "Cardinals",
+    "start_time": "2026-04-05T23:25:42.669127+00:00",
+    "event_title": "Cardinals at Cubs"
+  },
+  {
+    "fixture_id": "1600179047",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Phillies",
+    "away_team": "Nationals",
+    "start_time": "2026-04-05T17:17:25.730591+00:00",
+    "event_title": "Nationals at Phillies"
+  },
+  {
+    "fixture_id": "1600180063",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Orioles",
+    "away_team": "Blue Jays",
+    "start_time": "2026-04-05T23:03:01.648828+00:00",
+    "event_title": "Blue Jays at Orioles"
+  },
+  {
+    "fixture_id": "1600180688",
+    "sport": "Baseball",
+    "league": "MLB",
+    "home_team": "Twins",
+    "away_team": "Guardians",
+    "start_time": "2026-04-05T17:40:38.671535+00:00",
+    "event_title": "Guardians at Twins"
+  },
+  {
+    "fixture_id": "1600187360",
+    "sport": "Hockey",
+    "league": "NHL",
+    "home_team": "Rangers",
+    "away_team": "Bruins",
+    "start_time": "2026-04-06T00:07:52.900471+00:00",
+    "event_title": "Bruins at Rangers"
+  },
+  {
+    "fixture_id": "1600190916",
+    "sport": "Hockey",
+    "league": "NHL",
+    "home_team": "Avalanche",
+    "away_team": "Stars",
+    "start_time": "2026-04-05T23:45:49.234553+00:00",
+    "event_title": "Stars at Avalanche"
+  },
+  {
+    "fixture_id": "1600200308",
+    "sport": "Hockey",
+    "league": "NHL",
+    "home_team": "Panthers",
+    "away_team": "Lightning",
+    "start_time": "2026-04-05T17:07:34.555586+00:00",
+    "event_title": "Lightning at Panthers"
+  },
+  {
+    "fixture_id": "1600205563",
+    "sport": "Hockey",
+    "league": "NHL",
+    "home_team": "Oilers",
+    "away_team": "Canucks",
+    "start_time": "2026-04-05T18:57:22.748438+00:00",
+    "event_title": "Canucks at Oilers"
+  },
+  {
+    "fixture_id": "1600213842",
+    "sport": "Hockey",
+    "league": "NHL",
+    "home_team": "Hurricanes",
+    "away_team": "Devils",
+    "start_time": "2026-04-05T16:25:43.377256+00:00",
+    "event_title": "Devils at Hurricanes"
+  },
+  {
+    "fixture_id": "1600221459",
+    "sport": "Football",
+    "league": "NFL",
+    "home_team": "Chiefs",
+    "away_team": "Bills",
+    "start_time": "2026-04-05T17:27:58.590277+00:00",
+    "event_title": "Bills at Chiefs"
+  },
+  {
+    "fixture_id": "1600223846",
+    "sport": "Football",
+    "league": "NFL",
+    "home_team": "Eagles",
+    "away_team": "Cowboys",
+    "start_time": "2026-04-05T20:23:23.182428+00:00",
+    "event_title": "Cowboys at Eagles"
+  },
+  {
+    "fixture_id": "1600233143",
+    "sport": "Football",
+    "league": "NFL",
+    "home_team": "49ers",
+    "away_team": "Lions",
+    "start_time": "2026-04-05T19:17:03.617783+00:00",
+    "event_title": "Lions at 49ers"
+  },
+  {
+    "fixture_id": "1600242820",
+    "sport": "Football",
+    "league": "NFL",
+    "home_team": "Ravens",
+    "away_team": "Bengals",
+    "start_time": "2026-04-05T18:59:38.418185+00:00",
+    "event_title": "Bengals at Ravens"
+  }
+]

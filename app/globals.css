@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@import "ag-grid-community/styles/ag-grid.css";
+@import "ag-grid-community/styles/ag-theme-quartz.css";
+
+:root {
+  --bg: #ece7dd;
+  --bg-strong: #e0d8ca;
+  --panel: rgba(255, 255, 255, 0.82);
+  --panel-strong: rgba(255, 255, 255, 0.94);
+  --ink: #112031;
+  --muted: #546273;
+  --accent: #d05f1f;
+  --accent-soft: rgba(208, 95, 31, 0.12);
+  --line: rgba(17, 32, 49, 0.12);
+  --positive: #157347;
+  --negative: #b02a37;
+  --warning: #936a00;
+  --shadow: 0 18px 60px rgba(19, 34, 47, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(208, 95, 31, 0.16), transparent 32%),
+    linear-gradient(180deg, #f2ece1 0%, #e7dfd3 100%);
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family:
+    "IBM Plex Sans",
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.panel {
+  background: var(--panel);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.panel-strong {
+  background: var(--panel-strong);
+}
+
+.kpi-pill {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.ag-theme-quartz {
+  --ag-background-color: rgba(255, 255, 255, 0.7);
+  --ag-foreground-color: #162534;
+  --ag-header-background-color: rgba(237, 231, 221, 0.92);
+  --ag-odd-row-background-color: rgba(255, 255, 255, 0.36);
+  --ag-row-hover-color: rgba(208, 95, 31, 0.08);
+  --ag-selected-row-background-color: rgba(208, 95, 31, 0.12);
+  --ag-border-color: rgba(17, 32, 49, 0.08);
+  --ag-font-size: 12px;
+  --ag-grid-size: 6px;
+  --ag-header-height: 42px;
+  --ag-row-height: 32px;
+  --ag-input-focus-border-color: rgba(208, 95, 31, 0.45);
+  --ag-range-selection-border-color: rgba(208, 95, 31, 0.45);
+}
+
+.ag-cell-center-y {
+  display: flex;
+  align-items: center;
+}
+
+.status-cell {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-InFlight {
+  background: rgba(84, 98, 115, 0.12);
+  color: #344353;
+}
+
+.status-Ack {
+  background: rgba(21, 115, 71, 0.13);
+  color: var(--positive);
+}
+
+.status-PartiallyFilled {
+  background: rgba(147, 106, 0, 0.14);
+  color: var(--warning);
+}
+
+.status-Filled {
+  background: rgba(21, 115, 71, 0.12);
+  color: var(--positive);
+}
+
+.status-Canceled,
+.status-Rejected {
+  background: rgba(176, 42, 55, 0.12);
+  color: var(--negative);
+}
+
+.mono {
+  font-family:
+    "IBM Plex Mono",
+    "SFMono-Regular",
+    ui-monospace,
+    monospace;
+}

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PinPredict_Senior_Frontend_Interview_Brief</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11pt; line-height: 1.6; color: #1a1a1a; max-width: 750px; margin: 0 auto; padding: 2em; }
+  h1 { font-size: 24pt; color: #e8651a; margin-bottom: 0.1em; }
+  h2 { font-size: 16pt; color: #e8651a; margin-top: 1.5em; border-bottom: 2px solid #e8651a; padding-bottom: 0.2em; }
+  h3 { font-size: 13pt; color: #333; margin-top: 1.2em; }
+  blockquote { border-left: 4px solid #e8651a; margin: 1em 0; padding: 0.8em 1em; background: #fdf6f0; font-style: italic; color: #555; }
+  blockquote strong { color: #e8651a; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; margin: 1em 0; font-size: 10pt; }
+  th { background: #f5f5f5; border: 1px solid #ddd; padding: 0.5em 0.8em; text-align: left; font-weight: 600; }
+  td { border: 1px solid #ddd; padding: 0.4em 0.8em; }
+  tr:nth-child(even) { background: #fafafa; }
+  ul, ol { margin: 0.5em 0; } li { margin: 0.3em 0; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 1.5em 0; }
+  code { background: #f4f4f4; padding: 0.15em 0.4em; border-radius: 3px; font-size: 10pt; }
+</style>
+</head>
+<body>
+<h1 id="pinpredict">PinPredict</h1>
+<h2 id="senior-front-end-engineer-trading-ui">Senior Front-End Engineer
+(Trading UI)</h2>
+<h3 id="second-round-interview-take-home-exercise">Second Round
+Interview — Take-Home Exercise</h3>
+<hr />
+<h2 id="overview">Overview</h2>
+<p>Thank you for your continued interest in the Senior Front-End
+Engineer role at PinPredict. For this second round, we’d like you to
+work through a realistic engineering challenge based on our
+platform.</p>
+<p>This is a <strong>coding exercise</strong> — we want to see working
+code that demonstrates your design thinking, domain intuition, and
+engineering judgment. Architecture diagrams or design notes are welcome
+but not required; we care most about the code itself and the decisions
+embedded in it.</p>
+<blockquote>
+<p><strong>Time Budget: 3-4 hours</strong></p>
+<p><em>We respect your time. A focused, well-reasoned solution that
+handles the important cases is far more valuable than an exhaustive one
+that tries to cover everything. If you run out of time, leave comments
+or notes about what you’d do next — that’s useful signal too.</em></p>
+</blockquote>
+<hr />
+<h2 id="platform-context">Platform Context</h2>
+<p>PinPredict is a market maker on sports prediction markets. We
+continuously price and submit orders across thousands of concurrent
+markets on third-party prediction exchanges (Kalshi, Polymarket, and
+others). Being able to easily add new venues is a core requirement — we
+expect to be trading on 5-10 prediction markets in the near term.</p>
+<p>Our traders need <strong>real-time visibility</strong> into what the
+system is doing across all of these markets simultaneously. At any given
+moment, we may have active orders resting on exchanges across hundreds
+of fixtures (sporting events), and traders need to:</p>
+<ul>
+<li>See which fixtures have active orders and quickly navigate between
+them</li>
+<li>View the full order lifecycle for any fixture — orders placed,
+acknowledged, filled, canceled, rejected</li>
+<li>See an aggregate view of all active (resting) orders across every
+fixture at once</li>
+<li>Send commands back to the trading system — suspending or resuming
+quoting for a fixture</li>
+</ul>
+<p>The data volume is significant. During busy periods (multiple live
+games simultaneously), order lifecycle events can arrive at
+<strong>500-1000+ messages per second</strong> in bursts. The UI must
+remain responsive during these peaks — a laggy trading dashboard is
+dangerous — we may be taking on exposure that we aren’t seeing.</p>
+<hr />
+<h2 id="the-exercise">The Exercise</h2>
+<p><strong>Build a real-time trading dashboard</strong> that displays
+live order activity across multiple concurrent fixtures.</p>
+<p>Your dashboard should:</p>
+<ol type="1">
+<li><p><strong>Display fixtures with live status</strong> — Show all
+fixtures, organized in a way that lets a trader quickly find what
+they’re looking for. Fixtures with active (resting) orders should be
+visually distinguished from those without.</p></li>
+<li><p><strong>Show orders for a selected fixture</strong> — When a
+trader selects a fixture, display its orders in a high-performance data
+grid. Orders should update in real-time as new events arrive. The grid
+should support sorting and filtering — traders need to quickly find
+specific orders among potentially hundreds.</p></li>
+<li><p><strong>Provide an aggregate “all active” view</strong> — A
+single view showing all currently resting orders across every fixture.
+This could be thousands of rows, all updating in real-time. This is the
+view traders use to answer “what do we have out there right
+now?”</p></li>
+<li><p><strong>Support at least one interactive command</strong> — A
+trader should be able to select a fixture and send a “suspend” or
+“resume” command. This requires a round-trip to the backend. The UI
+should reflect the command’s effect.</p></li>
+<li><p><strong>Handle bursty data gracefully</strong> — The data feed
+will include quiet periods and bursts of 500-1000+ events per second.
+The UI must remain responsive during bursts. How you approach this is a
+key part of what we’re evaluating.</p></li>
+</ol>
+<h3 id="the-backend">The Backend</h3>
+<p>This is not a pure frontend role. You will need to build a
+<strong>backend service</strong> to support your dashboard. At minimum,
+it should:</p>
+<ul>
+<li>Serve the sample data (see below) and stream order events to the
+frontend over WebSocket</li>
+<li>Accept commands from the frontend (e.g., suspend/resume a fixture)
+via a REST endpoint</li>
+<li>The backend can be in any language you’re comfortable with</li>
+</ul>
+<h3 id="sample-data">Sample Data</h3>
+<p>We’ve provided a set of sample data files to get you started. These
+represent a realistic snapshot of order activity across multiple
+fixtures:</p>
+<ul>
+<li><strong><code>fixtures.json</code></strong> — Fixture metadata (ID,
+sport, league, teams, start time) for ~50 fixtures</li>
+<li><strong><code>orders.json</code></strong> — A set of ~5,000 order
+lifecycle events across those fixtures, representing the full range of
+order states (new, acknowledged, partially filled, filled, canceled,
+rejected)</li>
+</ul>
+<p>You are free to use this data however you like — load it as a static
+dataset, replay it as a simulated live feed, generate additional
+synthetic data from it, or use it purely as a reference for the data
+shape and build your own generator. How you approach data simulation and
+load testing is part of the exercise.</p>
+<h3 id="what-not-to-worry-about">What NOT to Worry About</h3>
+<ul>
+<li>Visual polish — this is an internal trading tool, not a consumer
+product. Functionality and performance matter far more than
+aesthetics.</li>
+<li>Authentication or user management</li>
+<li>Persistence / databases — in-memory is fine</li>
+<li>Mobile responsiveness — this will only ever run on desktop
+monitors</li>
+</ul>
+<hr />
+<h2 id="data-model">Data Model</h2>
+<h3 id="fixture">Fixture</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>fixture_id</code></td>
+<td>string</td>
+<td>Unique identifier</td>
+</tr>
+<tr>
+<td><code>sport</code></td>
+<td>string</td>
+<td>e.g., “Basketball”, “Soccer”, “Baseball”</td>
+</tr>
+<tr>
+<td><code>league</code></td>
+<td>string</td>
+<td>e.g., “NBA”, “EPL”, “MLB”</td>
+</tr>
+<tr>
+<td><code>home_team</code></td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td><code>away_team</code></td>
+<td>string</td>
+<td></td>
+</tr>
+<tr>
+<td><code>start_time</code></td>
+<td>string (ISO 8601)</td>
+<td>Game start time (UTC)</td>
+</tr>
+<tr>
+<td><code>event_title</code></td>
+<td>string</td>
+<td>e.g., “Lakers vs. Celtics”</td>
+</tr>
+</tbody>
+</table>
+<h3 id="order">Order</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>client_order_id</code></td>
+<td>string</td>
+<td>Our internal order ID</td>
+</tr>
+<tr>
+<td><code>fixture_id</code></td>
+<td>string</td>
+<td>Which fixture this order belongs to</td>
+</tr>
+<tr>
+<td><code>venue</code></td>
+<td>string</td>
+<td>Exchange name (e.g., “Kalshi”, “Polymarket”)</td>
+</tr>
+<tr>
+<td><code>period</code></td>
+<td>string</td>
+<td>“FullGame”, “1H”, “1Q”, etc.</td>
+</tr>
+<tr>
+<td><code>market_type</code></td>
+<td>string</td>
+<td>“Moneyline”, “Spread”, “Total”</td>
+</tr>
+<tr>
+<td><code>selection</code></td>
+<td>string</td>
+<td>“Home”, “Away”, “Over”, “Under”, “Draw”</td>
+</tr>
+<tr>
+<td><code>points</code></td>
+<td>number | null</td>
+<td>For spreads/totals (e.g., -3.5, 42.5)</td>
+</tr>
+<tr>
+<td><code>side</code></td>
+<td>string</td>
+<td>“Buy” or “Sell”</td>
+</tr>
+<tr>
+<td><code>price</code></td>
+<td>number</td>
+<td>Order price (0-100 cents for prediction markets)</td>
+</tr>
+<tr>
+<td><code>size</code></td>
+<td>number</td>
+<td>Number of contracts</td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td>string</td>
+<td>Current status (see below)</td>
+</tr>
+<tr>
+<td><code>fill_price</code></td>
+<td>number | null</td>
+<td>Price at which order was filled</td>
+</tr>
+<tr>
+<td><code>fill_size</code></td>
+<td>number | null</td>
+<td>Number of contracts filled</td>
+</tr>
+<tr>
+<td><code>timestamp</code></td>
+<td>string (ISO 8601)</td>
+<td>Time of this event</td>
+</tr>
+</tbody>
+</table>
+<h3 id="order-statuses">Order Statuses</h3>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>InFlight</code></td>
+<td>Order sent to exchange, awaiting response</td>
+</tr>
+<tr>
+<td><code>Ack</code></td>
+<td>Order acknowledged — resting on exchange (active)</td>
+</tr>
+<tr>
+<td><code>PartiallyFilled</code></td>
+<td>Some contracts filled, remainder still resting</td>
+</tr>
+<tr>
+<td><code>Filled</code></td>
+<td>Fully filled — terminal state</td>
+</tr>
+<tr>
+<td><code>Canceled</code></td>
+<td>Canceled — terminal state</td>
+</tr>
+<tr>
+<td><code>Rejected</code></td>
+<td>Rejected by exchange — terminal state</td>
+</tr>
+</tbody>
+</table>
+<p>An order’s lifecycle typically flows: <code>InFlight</code> →
+<code>Ack</code> → (<code>PartiallyFilled</code> →) <code>Filled</code>
+or <code>Canceled</code>. “Active” orders are those in <code>Ack</code>
+or <code>PartiallyFilled</code> status.</p>
+<hr />
+<h2 id="technology">Technology</h2>
+<p>Use whatever languages, frameworks, libraries, and tools you think
+work best. We don’t prescribe a stack — we want to see what you reach
+for and why. Our current frontend uses React, TypeScript, and AG Grid,
+but you are not required to use any of these.</p>
+<p>Use whatever AI assistants, search engines, or references you’d
+normally use in your work. We’re evaluating your judgment and design
+thinking, which will be clear in the discussion round regardless of how
+the code was produced.</p>
+<hr />
+<h2 id="what-were-evaluating">What We’re Evaluating</h2>
+<p>We’re not looking for a “correct answer” — there are many valid
+approaches. What we care about:</p>
+<ul>
+<li><strong>Performance under load</strong> — How does your UI handle
+hundreds of simultaneous updates? What strategies do you use to maintain
+responsiveness during bursts? How do you verify this works?</li>
+<li><strong>State management</strong> — How do you manage state across
+many fixtures, each updating independently? How do you avoid unnecessary
+re-renders?</li>
+<li><strong>Data grid at scale</strong> — The “all active” view may have
+thousands of rows updating in real-time. How do you keep this
+performant?</li>
+<li><strong>Full-stack ownership</strong> — Can you build the backend
+service that feeds your frontend? How do you think about the WebSocket
+protocol (snapshots vs. deltas, reconnection, etc.)?</li>
+<li><strong>Product instincts</strong> — There are no mockups or
+wireframes. How do you organize information for a power user who needs
+to monitor and act on live trading data? What UX decisions do you
+make?</li>
+<li><strong>Code quality</strong> — Clean, readable, well-structured
+code. Sensible separation of concerns. Tests where they matter.</li>
+</ul>
+<hr />
+<h2 id="what-happens-next">What Happens Next</h2>
+<p>We’ll review your code ahead of our next conversation. The discussion
+round (60-90 minutes) will cover:</p>
+<ul>
+<li><strong>Code walkthrough</strong> — Walk us through your
+architecture, key design decisions, and how you handle the hard
+cases</li>
+<li><strong>Performance deep-dive</strong> — How did you approach the
+burst scenario? What would break first if we 10x’d the data rate? How
+would you diagnose a performance issue in production?</li>
+<li><strong>Production realities</strong> — How would your design evolve
+for a real trading floor with multiple monitors, thousands of fixtures,
+and multiple data feeds (orders, trades, positions, market data)?</li>
+<li><strong>Your questions</strong> — We’ll reserve time for you to ask
+about the platform, the team, and the role</li>
+</ul>
+<hr />
+<h2 id="logistics">Logistics</h2>
+<p><strong>Submission:</strong> A link to a private GitHub/GitLab
+repository, or a zip file attached to email. Include a README with: -
+How to build and run your code (backend + frontend) - How to run any
+tests - Any design notes or decisions you want to highlight</p>
+<p>We’ll discuss your submission during the second round interview.
+There is no hard deadline — take the time you need to produce work
+you’re proud of, keeping in mind the 3-4 hour time budget guidance
+above.</p>
+<hr />
+<p><em>We’re excited to see your approach. If you have any questions
+about the brief, don’t hesitate to reach out.</em></p>
+<p><strong>The PinPredict Team</strong></p>
+</body>
+</html>
